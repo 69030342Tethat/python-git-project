@@ -4,7 +4,7 @@ import config
 
 def say_hello(name):
  now = datetime.datetime.now()   
- print(f"Hello, {name} from {config.APP_NAME}!")
+ print(f"Hi, {name} from {config.APP_NAME}!")
  print(f"today is {now.strftime('%Y-%m-%d')}.")
 
 def greet_user():
